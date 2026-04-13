@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am currently learning Machine learning algorithms<br>I am enthusiast about Data Analysis<br>I am software Engineering student at DHA SUFFA UNIVERSITY<br>I've studied Power bi, SQL, Excel for data analysis<br><br>
+I’m currently learning machine learning algorithms and have a strong enthusiasm for data analysis. I’m a Software Engineering student at DHA Suffa University, and I have built a solid foundation in data analysis through studying Microsoft Power BI, Microsoft Excel, and SQL.
 
 
 ## 🌐 Socials:
